@@ -1,0 +1,19 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<fingerprint>
+  <timestamp>2026-03-26 08:40:30.554 UTC</timestamp>
+  <md5sum>5f1232b3d1151267e3491d9b19658aa5</md5sum>
+  <fileName>Credential id=c3e2b3f3-50d8-4312-9fcb-6c4ad74f71c1 name=ec2-user</fileName>
+  <usages/>
+  <facets>
+    <com.cloudbees.plugins.credentials.fingerprints.NodeCredentialsFingerprintFacet plugin="credentials@1498.vd852f8831d79">
+      <timestamp>1774514582197</timestamp>
+      <nodeName>c-program</nodeName>
+      <timestamp0>1774514550046</timestamp0>
+    </com.cloudbees.plugins.credentials.fingerprints.NodeCredentialsFingerprintFacet>
+    <com.cloudbees.plugins.credentials.fingerprints.NodeCredentialsFingerprintFacet plugin="credentials@1498.vd852f8831d79">
+      <timestamp>1774618985338</timestamp>
+      <nodeName>java-node</nodeName>
+      <timestamp0>1774609532063</timestamp0>
+    </com.cloudbees.plugins.credentials.fingerprints.NodeCredentialsFingerprintFacet>
+  </facets>
+</fingerprint>

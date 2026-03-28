@@ -1,0 +1,9 @@
+Started by upstream project "[8mha:////4DNvI3Y9/sdWPrs0IGnAPQBZxsWydMAzA5hRdFqURl6oAAAAmh+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAweoBn6WflJ+gWZBalAG1N1QRwAWu8nu8cAAAA=[0mpipeline-job" build number [8mha:////4O0BIiVVmiyugvIwG5gqkhjipbAVRYP3BPOxJS2d8yTpAAAAnR+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAymEgYR/az8JP2CzIJUoI2puiCOoSkAVkvbNckAAAA=[0m15
+originally caused by:
+ Started by user [8mha:////4I1FubzTK6G6AzMnLSUAZBw0/xOF1lUlh+UyfxFzg7OJAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzWEgZu/dLi1CL9xJTczDwAj6GcLcAAAAA=[0madmin
+Running as SYSTEM
+Building remotely on [8mha:////4MnFnDkmtLnt+TZawNhr/furBMSm7rjLb6EzHhoinymFAAAAoB+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzOEgYR/eT83ILSktQi/WTdgqL89KLEXH0AYYxALckAAAA=[0mc-program (cprgm) in workspace /home/ubuntu/workspace/pipeline-downstream
+[pipeline-downstream] $ /bin/sh -xe /tmp/jenkins10992645016165401765.sh
++ echo pipeline-downstream job has been started
+pipeline-downstream job has been started
+Finished: SUCCESS

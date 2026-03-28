@@ -1,0 +1,35 @@
+Started by user [8mha:////4I1FubzTK6G6AzMnLSUAZBw0/xOF1lUlh+UyfxFzg7OJAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzWEgZu/dLi1CL9xJTczDwAj6GcLcAAAAA=[0madmin
+Running as SYSTEM
+Building remotely on [8mha:////4Nvss0SgzeQuEL5XAmKOe4wC0yGeJYLIIYp7UD9HeDipAAAAnh+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzOEgYR/eT83ILSktQifZBhunlAx+oDANvWS1rJAAAA[0mjava-node (java) in workspace /home/ec2-user/workspace/free-style-job
+The recommended git tool is: NONE
+No credentials specified
+Cloning the remote Git repository
+Cloning repository https://github.com/Abhi-git10/freestyle-pipeline-project.git
+ > git init /home/ec2-user/workspace/free-style-job # timeout=10
+Fetching upstream changes from https://github.com/Abhi-git10/freestyle-pipeline-project.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.47.3'
+ > git fetch --tags --force --progress -- https://github.com/Abhi-git10/freestyle-pipeline-project.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git config remote.origin.url https://github.com/Abhi-git10/freestyle-pipeline-project.git # timeout=10
+ > git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+Avoid second fetch
+ > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision e8e4a61d5b075efa902f8e7ac0df16c2dd88faf1 (refs/remotes/origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f e8e4a61d5b075efa902f8e7ac0df16c2dd88faf1 # timeout=10
+Commit message: "Initial commit"
+ > git rev-list --no-walk e8e4a61d5b075efa902f8e7ac0df16c2dd88faf1 # timeout=10
+[free-style-job] $ /bin/sh -xe /tmp/jenkins5612088270981153421.sh
++ echo 'build stagesstarted, 1.0.0 in dev'
+build stagesstarted, 1.0.0 in dev
++ echo 'running tests'
+running tests
++ echo 'deploying artifacts'
+deploying artifacts
+[free-style-job] $ /bin/sh -xe /tmp/jenkins5574494754631162827.sh
++ mvn clean install
+/tmp/jenkins5574494754631162827.sh: line 2: mvn: command not found
+Build step 'Execute shell' marked build as failure
+Archiving artifacts
+[description-setter] Description set: 
+Finished: FAILURE

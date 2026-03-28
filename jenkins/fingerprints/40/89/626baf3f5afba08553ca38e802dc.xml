@@ -1,0 +1,14 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<fingerprint>
+  <timestamp>2026-03-26 08:43:45.223 UTC</timestamp>
+  <md5sum>4089626baf3f5afba08553ca38e802dc</md5sum>
+  <fileName>Credential id=28497823-358a-405b-afbe-2e31973754a0 name=ubuntu</fileName>
+  <usages/>
+  <facets>
+    <com.cloudbees.plugins.credentials.fingerprints.NodeCredentialsFingerprintFacet plugin="credentials@1498.vd852f8831d79">
+      <timestamp>1774618986152</timestamp>
+      <nodeName>c-program</nodeName>
+      <timestamp0>1774609531991</timestamp0>
+    </com.cloudbees.plugins.credentials.fingerprints.NodeCredentialsFingerprintFacet>
+  </facets>
+</fingerprint>

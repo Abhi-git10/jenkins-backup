@@ -1,0 +1,23 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.0
+Build-Jdk-Spec: 17
+Specification-Title: Description Setter
+Specification-Version: 0.0
+Implementation-Title: Description Setter
+Implementation-Version: 264.v1957f215dcd5
+Group-Id: org.jenkins-ci.plugins
+Artifact-Id: description-setter
+Short-Name: description-setter
+Long-Name: Description Setter
+Url: https://github.com/jenkinsci/description-setter-plugin
+Plugin-Version: 264.v1957f215dcd5
+Hudson-Version: 2.479.1
+Jenkins-Version: 2.479.1
+Plugin-Dependencies: matrix-project:845.vffd7fa_f27555
+Plugin-Developers: 
+Plugin-ScmConnection: scm:git:https://github.com/jenkinsci/description-s
+ etter-plugin.git
+Plugin-ScmTag: 1957f215dcd591118508017800ae78022ad797d6
+Plugin-ScmUrl: https://github.com/jenkinsci/description-setter-plugin
+Implementation-Build: 1957f215dcd591118508017800ae78022ad797d6
+

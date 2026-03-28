@@ -1,0 +1,10 @@
+commit 32a6089a87e8a4edfdd47cdfa022c1ae359c6a72
+tree 50c5562994681a2b7b0b07258f770278909dfc94
+parent e4424fd1ec06454e57e1c7ac13e006b51fc867a8
+author Ubuntu <ubuntu@ip-172-31-32-165.ap-south-1.compute.internal> 2026-03-27 11:58:23 +0000
+committer Ubuntu <ubuntu@ip-172-31-32-165.ap-south-1.compute.internal> 2026-03-27 11:58:23 +0000
+
+    modify jenkinsfile
+
+
+:100644 100644 3d01e8a26664cf519a10154ca66be779c36b68dc aade678e1ae570d4c6408cdb44e866f038810031 M	Jenkinsfile

@@ -1,0 +1,9 @@
+Started by upstream project "[8mha:////4PpcgmE3OSkCw4EYGCJgAB1/v+Q9WP6w0z4gPt5L1Cr4AAAAnh+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAy+EgYR/az8JP20otRU3eKSypxUXRAXADQembXJAAAA[0mfree-style-job" build number [8mha:////4LwhSw5TwhiGTU6qZpD4rvkaWipbKBo8rAdI3dVDrv8oAAAAnh+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLQIwSBlH9rPwk/bSi1FTd4pLKnFRdENcUANpNw1DKAAAA[0m5
+originally caused by:
+ Started by user [8mha:////4I1FubzTK6G6AzMnLSUAZBw0/xOF1lUlh+UyfxFzg7OJAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzWEgZu/dLi1CL9xJTczDwAj6GcLcAAAAA=[0madmin
+Running as SYSTEM
+Building on the built-in node in workspace /var/lib/jenkins/workspace/freestyle-downstream
+[freestyle-downstream] $ /bin/sh -xe /tmp/jenkins11496392707736026324.sh
++ echo downstream job completed
+downstream job completed
+Finished: SUCCESS

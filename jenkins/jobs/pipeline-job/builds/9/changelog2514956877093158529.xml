@@ -1,0 +1,10 @@
+commit 7a066fd371cac38ca2972feaa0642f0076442b32
+tree 14964b87a02b1a6cab6cbe47cac2baac3d879249
+parent f6cb6556c83cf35878f95a13f8e969eee8b42f25
+author Ubuntu <ubuntu@ip-172-31-32-165.ap-south-1.compute.internal> 2026-03-27 11:27:42 +0000
+committer Ubuntu <ubuntu@ip-172-31-32-165.ap-south-1.compute.internal> 2026-03-27 11:27:42 +0000
+
+    adding pom file
+
+
+:000000 100644 0000000000000000000000000000000000000000 6b6978cd31baf0059cb528bcdff69cf8bb02b68c A	pom.xml

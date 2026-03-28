@@ -1,0 +1,2 @@
+SSHLauncher{host='13.232.138.250', port=22, credentialsId='c3e2b3f3-50d8-4312-9fcb-6c4ad74f71c1', jvmOptions='', javaPath='', prefixStartSlaveCmd='', suffixStartSlaveCmd='', launchTimeoutSeconds=60, maxNumRetries=10, retryWaitTime=15, sshHostKeyVerificationStrategy=hudson.plugins.sshslaves.verifiers.NonVerifyingKeyVerificationStrategy, tcpNoDelay=true, trackCredentials=true}
+[03/27/26 06:41:55] [SSH] Opening SSH connection to 13.232.138.250:22.
